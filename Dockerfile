@@ -30,7 +30,7 @@ RUN CGO_ENABLED=0 GOTOOLCHAIN=local GOOS=${TARGETOS:-linux} GOARCH=${TARGETARCH}
 
 # Use distroless as minimal base image to package the manager binary
 # Refer to https://github.com/GoogleContainerTools/distroless for more details
-FROM gcr.io/distroless/static:nonroot
+FROM gcr.io/distroless/static:nonroot@sha256:8ce6dd87e9823c5b48dcfb2c8604714ccb351ce59607327bcc4957448da279b5
 LABEL source_repository="https://github.com/sapcc/cni-nanny"
 
 WORKDIR /
